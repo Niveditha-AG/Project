@@ -1,17 +1,16 @@
 // import { useState } from 'react'
-import './App.css'
+import { Navbar } from './components/Navbar.tsx' ;
+import { GlobalStyle } from './Styles/GlobalStyles.ts';
 
 function App() {
 
-  return (
+    return (
+      <>
+        <GlobalStyle/>
+         <Navbar/>
+      </>  
 
-
-
-    <div className="App">
-      <h1>Welcome to my React App!</h1>
-      <p>This is a simple React application.</p>
-    </div>
-)
+  )
 
 
   
